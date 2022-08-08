@@ -1,19 +1,39 @@
 # MusicalBox Wiki
 
+## Hardware
+
+### Microcontroller
+
+Informations about the microcontroler are on the vendor and sales pages:
+* https://shop.pimoroni.com/products/pimoroni-pico-lipo
+* https://www.berrybase.de/pimoroni-pico-lipo-16mb
+
+### Adafruit MAX98357 I2S Class-D Mono Amp
+
+Information: [Adafruit MAX98357 I2S Class-D Mono Amp](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp)
+
+#### Reducing popping while playing new audio
+
+For the Raspberry PI, it exists an solution to fix the popping: [Pi I2S Tweaks](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pi-i2s-tweaks)
+
 ## Installation
 
 ### Firmware
 
 #### MicroPython
-* https://micropython.org/download/PIMORONI_PICOLIPO_16MB/
+Download page: [https://micropython.org/download/PIMORONI_PICOLIPO_16MB](https://micropython.org/download/PIMORONI_PICOLIPO_16MB)
 
 For the playback of sound files additional modules are needed in MicroPython. A simpler approach is to use CircuitPython, it is based on MicroPython and contains the necessary modules without additional installation.
 
 #### CircuitPython
-* https://circuitpython.org/board/pimoroni_picolipo_16mb/
 
-An overview of the included modules CircuitPython supported on the Pimoroni Pico LiPo (16MB):
-  * https://docs.circuitpython.org/en/latest/shared-bindings/support_matrix.html
+Guide to get started with CircuitPython: [Welcome To CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython)
+
+An overview of the included modules CircuitPython supported on the Pimoroni Pico LiPo (16MB): \
+[https://docs.circuitpython.org/en/latest/shared-bindings/support_matrix.html](https://docs.circuitpython.org/en/latest/shared-bindings/support_matrix.html)
+
+Download page: [https://circuitpython.org/board/pimoroni_picolipo_16mb](https://circuitpython.org/board/pimoroni_picolipo_16mb)
+
 
 ### links
 * audio output
