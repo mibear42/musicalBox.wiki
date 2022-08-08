@@ -34,6 +34,13 @@ An overview of the included modules CircuitPython supported on the Pimoroni Pico
 
 Download page: [https://circuitpython.org/board/pimoroni_picolipo_16mb](https://circuitpython.org/board/pimoroni_picolipo_16mb)
 
+## Sound file
+
+    ffmpeg -i d-dur_sonate_schumann_16bit_test.wav -c:a pcm_s16le -ar 16000 d-dur_sonate_schumann_16bit_test_v2.wav
+
+      Traceback (most recent call last):
+      File "<stdin>", line 6, in <module>
+      ValueError: Data chunk must follow fmt chunk
 
 ### links
 * audio output
