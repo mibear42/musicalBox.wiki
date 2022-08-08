@@ -40,3 +40,8 @@ Download page: [https://circuitpython.org/board/pimoroni_picolipo_16mb](https://
   * https://learn.adafruit.com/circuitpython-essentials/circuitpython-audio-out
   * https://github.com/todbot/circuitpython-tricks#audio-out-using-i2s
   * [Playing sounds from the Raspberry Pi Pico using CircuitPython – a journey of discovery](https://www.recantha.co.uk/blog/?p=20950)
+  * https://docs.circuitpython.org/en/latest/shared-bindings/audiocore/index.html#audiocore.WaveFile \
+    > class audiocore.WaveFile(file: BinaryIO, buffer: circuitpython_typing.WriteableBuffer)
+    >> Load a wave file for audio playback \
+    >> A .wav file prepped for audio playback. Only mono and stereo files are supported. Samples must be 8 bit unsigned or 16 bit signed. If a buffer is provided, it will be used instead of allocating an internal buffer, which can prevent memory fragmentation. \
+    >> Load a .wav file for playback with audioio.AudioOut or audiobusio.I2SOut.
