@@ -12,6 +12,8 @@ For the playback of sound files additional modules are needed in MicroPython. A 
 #### CircuitPython
 * https://circuitpython.org/board/pimoroni_picolipo_16mb/
 
+An overview of the included modules CircuitPython supported on the Pimoroni Pico LiPo (16MB):
+  * https://docs.circuitpython.org/en/latest/shared-bindings/support_matrix.html
 
 ### links
 * audio output
